@@ -1,0 +1,60 @@
+{
+  "banana": {"kcal_per_100g": 89, "default_portion_g": 100},
+  "apple": {"kcal_per_100g": 52, "default_portion_g": 150},
+  "orange": {"kcal_per_100g": 47, "default_portion_g": 130},
+  "pizza": {"kcal_per_100g": 266, "default_portion_g": 150},
+  "sandwich": {"kcal_per_100g": 250, "default_portion_g": 200},
+
+  "chocolate": {"kcal_per_100g": 546, "default_portion_g": 50},
+  "salad": {"kcal_per_100g": 15, "default_portion_g": 200},
+  "steak": {"kcal_per_100g": 250, "default_portion_g": 200},
+  "pasta": {"kcal_per_100g": 131, "default_portion_g": 200},
+  "ice_cream": {"kcal_per_100g": 207, "default_portion_g": 100},
+
+  "yogurt": {"kcal_per_100g": 59, "default_portion_g": 150},
+  "bread": {"kcal_per_100g": 265, "default_portion_g": 100},
+  "rice": {"kcal_per_100g": 130, "default_portion_g": 200},
+  "chicken": {"kcal_per_100g": 239, "default_portion_g": 150},
+  "fish": {"kcal_per_100g": 206, "default_portion_g": 150},
+
+  "potato": {"kcal_per_100g": 77, "default_portion_g": 150},
+  "broccoli": {"kcal_per_100g": 34, "default_portion_g": 200},
+  "carrot": {"kcal_per_100g": 41, "default_portion_g": 100},
+  "egg": {"kcal_per_100g": 155, "default_portion_g": 50},
+  "cheese": {"kcal_per_100g": 402, "default_portion_g": 30},
+
+  "nuts": {"kcal_per_100g": 607, "default_portion_g": 30},
+  "hummus": {"kcal_per_100g": 166, "default_portion_g": 100},
+  "quinoa": {"kcal_per_100g": 120, "default_portion_g": 150},
+  "tofu": {"kcal_per_100g": 76, "default_portion_g": 150},
+  "lentils": {"kcal_per_100g": 116, "default_portion_g": 200}
+  ,
+  "cucumber": {"kcal_per_100g": 16, "default_portion_g": 200},
+  "bell_pepper": {"kcal_per_100g": 31, "default_portion_g": 150},
+  "spinach": {"kcal_per_100g": 23, "default_portion_g": 200},
+  "zucchini": {"kcal_per_100g": 17, "default_portion_g": 200},
+  "cauliflower": {"kcal_per_100g": 25, "default_portion_g": 200},
+
+  "grapes": {"kcal_per_100g": 69, "default_portion_g": 150},
+  "strawberries": {"kcal_per_100g": 32, "default_portion_g": 150},
+  "blueberries": {"kcal_per_100g": 57, "default_portion_g": 150},
+  "kiwi": {"kcal_per_100g": 61, "default_portion_g": 100},
+  "peach": {"kcal_per_100g": 39, "default_portion_g": 150},
+
+  "watermelon": {"kcal_per_100g": 30, "default_portion_g": 200},
+  "pineapple": {"kcal_per_100g": 50, "default_portion_g": 150},
+  "mango": {"kcal_per_100g": 60, "default_portion_g": 150},
+  "papaya": {"kcal_per_100g": 43, "default_portion_g": 150},
+  "coconut": {"kcal_per_100g": 354, "default_portion_g": 50},
+  
+  "cereal": {"kcal_per_100g": 375, "default_portion_g": 50},
+  "oatmeal": {"kcal_per_100g": 68, "default_portion_g": 150},
+  "granola": {"kcal_per_100g": 471, "default_portion_g": 50},
+  "pancakes": {"kcal_per_100g": 227, "default_portion_g": 100},
+  "waffles": {"kcal_per_100g": 291, "default_portion_g": 100},
+  "soup": {"kcal_per_100g": 40, "default_portion_g": 250},
+  "sushi": {"kcal_per_100g": 130, "default_portion_g": 150},
+  "tacos": {"kcal_per_100g": 226, "default_portion_g": 150},
+  "Biscuits": {"kcal_per_100g": 502, "default_portion_g": 30},
+  "ketchup": {"kcal_per_100g": 100, "default_portion_g": 15}
+}
